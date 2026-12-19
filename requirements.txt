@@ -1,0 +1,13 @@
+# Tested with Python 3.12 / LangChain 1.x (December 2026). Python 3.10+ required.
+langchain-core>=1.0,<2
+langchain-classic>=1.0,<2        # EnsembleRetriever lives here since LangChain 1.0
+langchain-community>=0.4,<0.5    # PyPDFLoader, BM25Retriever, FAISS
+langchain-text-splitters>=1.0,<2
+langchain-google-genai>=4.0,<5
+pydantic>=2.0,<3
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+pypdf>=5.0
+numpy>=1.26
+streamlit>=1.50
+python-dotenv>=1.0

@@ -1,0 +1,17 @@
+[project]
+name = "hybrid-rag-assistant"
+version = "1.0.0"
+description = "Hybrid (BM25 + FAISS) RAG assistant for the Invest Telangana Global Summit 2026 report"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.ruff]
+line-length = 160
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "S"]
+ignore = ["S101"]   # assert is fine in tests
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S105", "S106"]
