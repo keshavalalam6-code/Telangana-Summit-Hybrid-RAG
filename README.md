@@ -145,4 +145,5 @@ Covered: fixed-chunk size/overlap, validation, path traversal, tamper detection,
 
 ## Author
 
-Keshava lalam — https://github.com
+Keshava lalam — https://github.com/keshavalalam6-code/Telangana-Summit-Hybrid-RAG
+
